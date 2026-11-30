@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "JARVIS V2.4.1 - UI + Sidebar + Plus Menu + SVG Logo"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/jarvis.git
+git push -u origin main
